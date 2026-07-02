@@ -1,0 +1,61 @@
+<html>
+<head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene background="color: yellow">
+
+        <!-- Arriba -->
+        <a-box position="0 1 -5" color="#4CC3D9">
+            <a-entity
+                position="0 0.7 0"
+                text="value: Arriba; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+        <!-- Izquierda -->
+        <a-box position="-1 0 -5" color="#4CC3D9">
+            <a-entity
+                position="-0.7 0 0"
+                rotation="0 90 0"
+                text="value: Izquierda; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+        <!-- Derecha -->
+        <a-box position="1 0 -5" color="#4CC3D9">
+            <a-entity
+                position="0.7 0 0"
+                rotation="0 -90 0"
+                text="value: Derecha; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+        <!-- Abajo -->
+        <a-box position="0 -1 -5" color="#4CC3D9">
+            <a-entity
+                position="0 -0.7 0"
+                text="value: Abajo; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+        <!-- Frente -->
+        <a-box position="0 0 -4" color="#4CC3D9">
+            <a-entity
+                position="0 0 0.7"
+                text="value: Frente; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+        <!-- Atrás -->
+        <a-box position="0 0 -6" color="#4CC3D9">
+            <a-entity
+                position="0 0 -0.7"
+                rotation="0 180 0"
+                text="value: Atras; color: black; width: 4; align: center">
+            </a-entity>
+        </a-box>
+
+    </a-scene>
+</body>
+</html>
